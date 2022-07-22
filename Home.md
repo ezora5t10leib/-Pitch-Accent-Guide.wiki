@@ -8,7 +8,7 @@ These changes include but are not limited to:
 
 In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when making requests or asking questions. 
 
-# **Section 1 keijo** (係助)**:**
+# Section 1 keijo (係助):
   
 **Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.**
 
@@ -32,7 +32,8 @@ https://streamable.com/gub1de
 くらい/ぐらい is the same as らしい when attached to nouns, but the attached くらい/ぐらい becomes pattern [1] when attached. 兄ぐらい is now acceptable as either pattern [1] or [3].
 
 ### Adjective + Noun Pairing
-平板 adjectives 赤い will be read by some people as 中高 despite actually being 平板, but if connected to a noun it should always be the flat reading. 
+
+平板 [0] adjectives 赤い will be read by some people as 中高 despite actually being 平板, but **if connected to a noun the adjective should always have a [0] reading.** 
 
 _Text example:_「重い蓋が割れた」[0]
 
@@ -44,9 +45,11 @@ https://streamable.com/ofwo35
 
 As an aside, when a character shouts 「おもい！」 can often have an accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail below. 
 
-# **Section 3 other "Grouping":**
+# Section 3 other "Grouping":
 
-On groups of words: i.e. 君の名は can often be read as a group. Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often. Both are 平板 and are often (but not always) read together in one string, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent) but is still present. If it is not present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
+**Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often.** 
+
+Phrases like 君の名は (the title of the popular anime) can often be read as a group. Both are 平板 and are often (but not always) read together in one string, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent/any-non [0] word) but is still present. If it is _not_ present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
 
 _Example of grouping:_「一緒に表示される」[0]
 
@@ -58,15 +61,15 @@ _Example:_「気が晴れる」[4]
 
 https://streamable.com/r5boeq
 
-This is very ordinary and might even be expected by learners, but is worth mention because the rule also applies to 尾高 word endings as well. This means pitch will still drop on the last 拍 making the 時 in その時 appear to be 頭高 but this is not because 時 has two pitch accents, the phrase is simply being read as a singular idea/noun and the drop is taking place on the last 拍. Phrases like this one can still be broken up, and there can be a slight drop between the two words, but just expect to hear it the aforementioned way more often than not. 
+This is very ordinary and might even be expected by learners at this point, but it's worth mentioning because the rule also applies to 尾高 word endings as well. This means pitch will still drop on the last 拍 making the 時 in その時 appear to be 頭高 but this is not because 時 has two pitch accents, the phrase is simply being read as a singular idea/noun and the drop is taking place on the last 拍. Phrases like this one can still be broken up, and there can be a slight drop between the two words, but just expect to hear it the aforementioned more often than not. 
 
 _Example:_ 「発現した時」[7]
 
 https://streamable.com/xzzvcx
 
-When any of the various particle enders/connectors are present, the sentence ending dip does not occur on that beat (because it's no longer the last one) and sentence ending 平板 words are read according to their dictionary form. The logical extension of this principle is that it applies for 尾高 words. Where there is no sentence ending particle the slight pitch drop will take place on the last 拍. 
+When any of the various particle enders or connectors are present, the sentence ending dip does not occur on that beat (because it's no longer the last one) and sentence ending 平板 words are read according to their dictionary form. The logical extension of this principle is that it applies for 尾高 words. Where there is no sentence ending particle the slight pitch drop will take place on the last 拍. 
 
-_Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern
+_Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern.
 
 https://streamable.com/cezs04
 
@@ -93,7 +96,7 @@ _Example:_「休みの日」[0]
 
 https://streamable.com/zoqndn
 
-Now at some point, the savvy reader might be puzzled by the prospect of having two different types of pitch drops in a language with only high/low pitch. This confusion is totally warranted. For the purposes of teaching and barebone comprehensibility this is all that is needed. However most humans are not robots outputting 1's and 0's, and so the most natural ways of speaking breaks this mold, and break it often. In fact, nearly all of the longer audio clips in this post cover a colorful and emotive range of pitch. 
+Now at some point, the savvy learner might be puzzled by the prospect of having two different types of pitch drops in a language with only high/low pitch. This confusion is totally warranted. For the purposes of teaching and barebone comprehensibility this is all that is needed. However most humans are not robots outputting 1's and 0's, and so the most natural ways of speaking breaks this mold, and break it often. In fact, nearly all of the longer audio clips in this post cover a colorful and emotive range of pitch. 
 
 Please view this video to see a native explain one aspect of this.
 
@@ -101,4 +104,4 @@ https://youtu.be/Dhe6LkUmZmA
 
 追伸～ 全部の例はダンまち第5話から来たんだ！
 
-It's all fairly common. 
+All things said, it's fairly common. 
