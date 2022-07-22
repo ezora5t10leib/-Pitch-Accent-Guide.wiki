@@ -1,5 +1,5 @@
 
-This is the condensed information primarily from https://www.youtube.com/c/SeizeJapanese please check out this channel if you have the time, especially if you are a newer learner. I have adapted this information to be more quickly consumable for intermediate+ learners
+This is the condensed information primarily from https://www.youtube.com/c/SeizeJapanese please check out this channel if you have the time, especially if you are a newer learner. I have adapted this information to be more quickly consumable for intermediate+ learners and will be condensing it with even more resources in the future.
 
 These changes include but are not limited to:
 * Removal of exclusively beginner oriented content
