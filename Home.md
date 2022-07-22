@@ -6,7 +6,7 @@ These changes include but are not limited to:
 * Removal of more commonly available pitch knowledge
 * Removal of single use rules and examples
 
-In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when asking. 
+In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when making requests or asking questions. 
 
   Section 1 keijo (係助): 
   
