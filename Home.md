@@ -1,16 +1,16 @@
 
 This is the condensed information primarily from https://www.youtube.com/c/SeizeJapanese please check out this channel if you have the time, especially if you are a newer learner. I have adapted this information to be more quickly consumable for intermediate+
 
-This entails but is not limited to:
+This pruning entails but is not limited to:
 * Exclusively beginner oriented content
-* Readily available knowledge
+* More commonly available knowledge
 * Single use rules and examples
 
 In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out the linked channel. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when asking. 
 
   Section 1 keijo (係助): 
   
-平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、とか (2 kana 係助) the two kana will become 頭高[1] accent.
+平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、とか (2 kana 係助) the two kana will become 頭高 [1] accent.
 
 Example:「それより」[3]
 
@@ -18,23 +18,23 @@ https://streamable.com/kg5xgh
 
 (Note Streamable links will auto loop if viewed directly on the site!)
 
-But, please note the exception of から、 ほど which are 平板[0],  and だけ which maintains 尾高 dropping on the next 拍 after the word.
+But, please note the exception of から、 ほど which are 平板 [0],  and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
 Example:「だけど」[2]
 
 https://streamable.com/gcfniu
 
-Section 2 Adjectives:
+Section 2 Adjectives + Nouns: (Both Adjectival suffixes and noun + adjectives "grouping" are discussed)
 
-らしい appended to nouns has the effect of creating multiple valid pitches for the same words. They have the option of making 頭高 nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. You can view this in a similar manner to verb stem pitch interaction.) If you're speaking, pick one and try to be consistent.
+らしい appended to nouns has the effect of creating multiple valid pitches for the same words. They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. You can view this in a similar manner to verb stem pitch interaction.) Pick one and try to be consistent.
 
-くらい/ぐらい is the same as らしい when attached to nouns, but the attached くらい/ぐらい becomes pattern [1] when attached. 兄ぐらい is now either pattern [1] or [3].
+くらい/ぐらい is the same as らしい when attached to nouns, but the attached くらい/ぐらい becomes pattern [1] when attached. 兄ぐらい is now acceptable as either pattern [1] or [3].
 
 平板 adjectives 赤い will be read by some people as 中高 despite actually being 平板, but if connected to a noun it should always be the flat reading. 
 
 Text example:「重い蓋が割れた」[0]
 
-The 重い in 重い蓋が割れた should be kept at 平板[0]. The speaker may choose to drop slightly after the adjective, but not during the adjective itself. If the noun has any accent, the adjective portion should still be kept flat. This is why dictionary entries for more common compound words like 貰い物 are 平板. 
+The 重い in 重い蓋が割れた should be kept at 平板 [0]. The speaker may choose to drop slightly after the adjective, but not during the adjective itself. If the noun has any accent, the adjective portion should still be kept flat. This is why dictionary entries for more common compound words like 貰い物 are 平板. 
 
 Video example:「貰い物 」 [0] (notice the the drop in だけど [2] again)
 
@@ -70,14 +70,15 @@ https://streamable.com/jyhri2
 
 Section 4: Closing reminders for "Grouping": 
 
+
 Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
 
 Example:「弱い自分を」 [2]
 
 https://streamable.com/pajak5
 
-Helper verbs which drop that follow groups will still drop as always.
 
+Helper verbs which drop that follow groups will still drop as always.
 
 Example:「気が回らなくて」[6]
 
@@ -89,6 +90,13 @@ https://streamable.com/darj2i
 Example:「休みの日」[0]
 
 https://streamable.com/zoqndn
+
+Now at some point, the mathematically savvy reader would be puzzled by the prospect of having two different types of pitch drops in a language with only high/low pitch. This confusion is totally warranted. For the purposes of teaching and barebone comprehensibility this is all that is needed. However most humans are not robots outputting 1's or 0's, and so the most natural ways of speaking breaks this mold, and break it often. 
+
+Please view this video to see a native explain one aspect of this.
+
+https://youtu.be/Dhe6LkUmZmA
+
 
 追伸～ 全部の例はダンまち第5話から来たんだ！
 
