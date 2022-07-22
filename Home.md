@@ -1,5 +1,5 @@
 
-This is the condensed information primarily from https://www.youtube.com/c/SeizeJapanese please check out this channel if you have the time, especially if you are a newer learner. I have adapted this information to be more quickly consumable for intermediate+
+`This is the condensed information primarily from https://www.youtube.com/c/SeizeJapanese please check out this channel if you have the time, especially if you are a newer learner. I have adapted this information to be more quickly consumable for intermediate+
 
 This entails but is not limited to:
 
@@ -81,3 +81,4 @@ https://streamable.com/zoqndn
 
 追伸～ 全部の例はダンまち第5話から来たんだ！
 It's all fairly common. 
+`
