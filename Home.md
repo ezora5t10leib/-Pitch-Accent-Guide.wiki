@@ -9,6 +9,8 @@ These changes include but are not limited to:
 
 In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when making requests or asking questions. 
 
+Lastly, none of this is not a substitution for listening to native content but a supplement to it, or to confirm any suspicions an experienced learner might have about how people actually speak Japanese. 
+
 # Section 1 keijo (係助):
   
 **Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.**
