@@ -12,7 +12,7 @@ In the end this is my personal judgment and you may find that some things detail
   
 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、とか (2 kana 係助) the two kana will become 頭高 [1] accent.
 
-Example:「それより」[3]
+_Example:_「それより」[3]
 
 https://streamable.com/5ov9ez
 
@@ -20,7 +20,7 @@ https://streamable.com/5ov9ez
 
 Please note the exception of から and ほど (which is a noun, but was included in the list anyway, so I'll leave it for now) which are 平板 [0],  and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
-Example:「だけど」[2]
+_Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
@@ -32,11 +32,11 @@ https://streamable.com/gub1de
 
 平板 adjectives 赤い will be read by some people as 中高 despite actually being 平板, but if connected to a noun it should always be the flat reading. 
 
-Text example:「重い蓋が割れた」[0]
+_Text example:_「重い蓋が割れた」[0]
 
 The 重い in 重い蓋が割れた should be kept at 平板 [0]. The speaker may choose to drop slightly after the adjective, but not during the adjective itself. If the noun has any accent, the adjective portion should still be kept flat. This is why dictionary entries for more common compound words like 貰い物 are 平板. 
 
-Video example:「貰い物 」 [0] (notice the the drop in だけど [2] again)
+_Video example:_「貰い物 」 [0] (notice the the drop in だけど [2] again)
 
 https://streamable.com/ofwo35
 
@@ -46,25 +46,25 @@ As an aside, when a character shouts 「おもい！」 can often have an accent
 
 On groups of words: i.e. 君の名は can often be read as a group. Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often. Both are 平板 and are often (but not always) read together in one string, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent) but is still present. If it is not present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
 
-Example of grouping:「一緒に表示される」[0]
+_Example of grouping:_「一緒に表示される」[0]
 
 https://streamable.com/oixole
 
 When a 平板 word is followed by a 中高  i.e. 胃が痛い the pitch will drop on the last 拍 making this group a pattern [4] accent and there often no drop in pitch between the words.
 
-Example:「気が晴れる」[4]
+_Example:_「気が晴れる」[4]
 
 https://streamable.com/r5boeq
 
 This is very ordinary and might even be expected by learners, but is worth mention because the rule also applies to 尾高 word endings as well. This means pitch will still drop on the last 拍 making the 時 in その時 appear to be 頭高 but this is not because 時 has two pitch accents, the phrase is simply being read as a singular idea/noun and the drop is taking place on the last 拍. Phrases like this one can still be broken up, and there can be a slight drop between the two words, but just expect to hear it the aforementioned way more often than not. 
 
-Example: 「発現した時」[7]
+_Example:_ 「発現した時」[7]
 
 https://streamable.com/xzzvcx
 
 When any of the various particle enders/connectors are present, the sentence ending dip does not occur on that beat (because it's no longer the last one) and sentence ending 平板 words are read according to their dictionary form. The logical extension of this principle is that it applies for 尾高 words. Where there is no sentence ending particle the slight pitch drop will take place on the last 拍. 
 
-Example: 「こんな時に」[5] leaves 時 with its regular [2] pattern
+_Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern
 
 https://streamable.com/cezs04
 
@@ -73,21 +73,21 @@ https://streamable.com/cezs04
 
 Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
 
-Example:「弱い自分を」 [2]
+_Example:_「弱い自分を」 [2]
 
 https://streamable.com/ebs8nx
 
 
 Helper verbs which drop that follow groups will still drop as always.
 
-Example:「気が回らなくて」[6]
+_Example:_「気が回らなくて」[6]
 
 https://streamable.com/pnc5g9
 
 
 尾高 + の is more well known, but I will include it here just in case, it isn't ironclad but for most 尾高 words which are followed by the particle の there is no drop. 
 
-Example:「休みの日」[0]
+_Example:_「休みの日」[0]
 
 https://streamable.com/zoqndn
 
