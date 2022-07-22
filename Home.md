@@ -1,10 +1,10 @@
 
 This is the condensed information primarily from https://www.youtube.com/c/SeizeJapanese please check out this channel if you have the time, especially if you are a newer learner. I have adapted this information to be more quickly consumable for intermediate+ learners
 
-This pruning entails but is not limited to:
-* Exclusively beginner oriented content
-* More commonly available knowledge
-* Single use rules and examples
+These changes include but are not limited to:
+* Removal of exclusively beginner oriented content
+* Removal of more commonly available pitch knowledge
+* Removal of single use rules and examples
 
 In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out the linked channel. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when asking. 
 
