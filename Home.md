@@ -79,7 +79,7 @@ _Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern.
 
 https://streamable.com/cezs04
 
-# **Section 4: Closing reminders for "Grouping"**
+# **Section 4: Closing disclaimers for "Grouping"**
 
 
 Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
