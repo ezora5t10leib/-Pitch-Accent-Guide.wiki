@@ -24,7 +24,9 @@ Please note the exception of から and ほど which are 平板 [0], and だけ 
 
 _Word Examples:_ 
 
-「身の程」みのほど[0] 「枝ごと」えだごと[3]
+「身の程」みのほど[0]
+
+「枝ごと」えだごと[3]
 
 _Video Example:_「だけど」[2]
 
