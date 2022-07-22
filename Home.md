@@ -8,9 +8,9 @@ These changes include but are not limited to:
 
 In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when making requests or asking questions. 
 
-  **Section 1 keijo** (係助)**:**
+# **Section 1 keijo** (係助)**:**
   
-平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、とか (2 kana 係助) the two kana will become 頭高 [1] accent.
+**Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.**
 
 _Example:_「それより」[3]
 
@@ -24,12 +24,14 @@ _Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
-**Section 2 Adjectives + Nouns: **(Both Adjectival suffixes and noun + adjectives "grouping" are discussed)
+# **Section 2 Adjectives + Nouns: **
 
-らしい appended to nouns has the effect of creating multiple valid pitches for the same words. They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. You can view this in a similar manner to verb stem pitch interaction.) Pick one and try to be consistent.
+### Adjectival Suffixes:
+**らしい appended to nouns has the effect of creating multiple valid pitches for the same words.** They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. You can view this in a similar manner to verb stem pitch interaction.) Pick one and try to be consistent.
 
 くらい/ぐらい is the same as らしい when attached to nouns, but the attached くらい/ぐらい becomes pattern [1] when attached. 兄ぐらい is now acceptable as either pattern [1] or [3].
 
+### Adjective + Noun Pairing
 平板 adjectives 赤い will be read by some people as 中高 despite actually being 平板, but if connected to a noun it should always be the flat reading. 
 
 _Text example:_「重い蓋が割れた」[0]
@@ -42,7 +44,7 @@ https://streamable.com/ofwo35
 
 As an aside, when a character shouts 「おもい！」 can often have an accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail below. 
 
-**Section 3 other "Grouping":**
+# **Section 3 other "Grouping":**
 
 On groups of words: i.e. 君の名は can often be read as a group. Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often. Both are 平板 and are often (but not always) read together in one string, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent) but is still present. If it is not present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
 
@@ -68,7 +70,7 @@ _Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern
 
 https://streamable.com/cezs04
 
-**Section 4: Closing reminders for "Grouping"**
+# **Section 4: Closing reminders for "Grouping"**
 
 
 Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
