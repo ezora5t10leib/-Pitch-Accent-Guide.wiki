@@ -36,8 +36,7 @@ Text example:「重い蓋が割れた」[0]
 
 The 重い in 重い蓋が割れた should be kept at 平板[0]. The speaker may choose to drop slightly after the adjective, but not during the adjective itself. If the noun has any accent, the adjective portion should still be kept flat. This is why dictionary entries for more common compound words like 貰い物 are 平板. 
 
-Video example:「貰い物 」 [0]
-(can hear the drop in だけど [2] again)
+Video example:「貰い物 」 [0] (notice the the drop in だけど [2] again)
 
 https://streamable.com/5vyyy3
 
