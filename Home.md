@@ -91,12 +91,11 @@ Example:「休みの日」[0]
 
 https://streamable.com/zoqndn
 
-Now at some point, the mathematically savvy reader would be puzzled by the prospect of having two different types of pitch drops in a language with only high/low pitch. This confusion is totally warranted. For the purposes of teaching and barebone comprehensibility this is all that is needed. However most humans are not robots outputting 1's or 0's, and so the most natural ways of speaking breaks this mold, and break it often. 
+Now at some point, the savvy reader might be puzzled by the prospect of having two different types of pitch drops in a language with only high/low pitch. This confusion is totally warranted. For the purposes of teaching and barebone comprehensibility this is all that is needed. However most humans are not robots outputting 1's and 0's, and so the most natural ways of speaking breaks this mold, and break it often. In fact, nearly all of the longer audio clips in this post cover a colorful range of pitch. 
 
 Please view this video to see a native explain one aspect of this.
 
 https://youtu.be/Dhe6LkUmZmA
-
 
 追伸～ 全部の例はダンまち第5話から来たんだ！
 
