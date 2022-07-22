@@ -8,7 +8,7 @@ These changes include but are not limited to:
 
 In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when making requests or asking questions. 
 
-  **Section 1 keijo (係助): **
+  **Section 1 keijo** (係助)**:**
   
 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、とか (2 kana 係助) the two kana will become 頭高 [1] accent.
 
