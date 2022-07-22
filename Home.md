@@ -16,7 +16,7 @@ Example:「それより」[3]
 
 https://streamable.com/kg5xgh
 
-(Note Streamable links will auto loop if viewed directly on streamable.)
+(Note Streamable links will auto loop if viewed directly on streamable)
 
 But, please note the exception of から、 ほど which are 平板 [0],  and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
