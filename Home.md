@@ -104,6 +104,10 @@ Here is a native explaining one aspect of this.
 
 https://youtu.be/Dhe6LkUmZmA
 
+
+
+***
+
 追伸～ 全部の例はダンまち第5話から来たんだ！
 
 All things said, it's fairly common. 
