@@ -98,7 +98,7 @@ _Example:_「休みの日」[0]
 
 https://streamable.com/zoqndn
 
-Now at some point, the savvy learner might be puzzled by the prospect of having two different types of pitch dropping in a language which supposedly only has high/low pitch. This confusion is warranted. For the purposes of teaching and barebone comprehensibility this is all that is needed. However most humans are not robots outputting 1's and 0's, and so the most natural ways of speaking breaks this mold, and break it often. In fact, nearly all of the longer audio clips in this post cover a colorful and emotive range of pitch. 
+Now at some point, the savvy learner might be puzzled by the prospect of having two different types of pitch dropping in a language which supposedly only has high/low pitch. This confusion is warranted. For teaching and sufficient comprehensibility, nothing more is needed. However most humans are not robots outputting 1's and 0's, and so the most natural ways of speaking breaks this mold, and break it often. In fact, nearly all of the longer audio clips in this post cover a colorful and emotive range of pitch. 
 
 Here is a native explaining one aspect of this.
 
