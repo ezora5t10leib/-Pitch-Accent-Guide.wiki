@@ -20,7 +20,7 @@ https://streamable.com/5ov9ez
 
 Please note the exception of から and ほど which are 平板 [0], and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
-ほど（程）is actually a noun, but I have elected to maintain its inclusion in this list, because it shows that a native source can have their own conceptions of how parts of speech should be considered, and expressions such as 身の程 [0] are very common.
+ほど（程）is actually a noun, but I have elected to maintain its inclusion in this list, because it shows that a native source can have their own conceptions of how parts of speech should be considered, and expressions such as 身の程 [0] are very common. So while being technically incorrect, it the slip up still provides real insight into an existing pattern. 
 
 _Example:_「だけど」[2]
 
