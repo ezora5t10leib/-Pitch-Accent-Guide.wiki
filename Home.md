@@ -20,9 +20,13 @@ https://streamable.com/5ov9ez
 
 Please note the exception of から and ほど which are 平板 [0], and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
-ほど（程）is actually a noun, but I have elected to maintain its inclusion in this list, because it shows that a native source can have their own conceptions of how parts of speech should be considered, and expressions such as 身の程 [0] are very common. So while being technically incorrect, it the slip up still provides real insight into an existing pattern. 
+ほど（程）is actually a noun as is ごと（如）, but they are in this section due to following the same pattern. 
 
-_Example:_「だけど」[2]
+_Word Examples:_ 
+
+「身の程」みのほど[0] 「枝ごと」えだごと[3]
+
+_Video Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
@@ -37,7 +41,7 @@ https://streamable.com/gub1de
 
 平板 [0] adjectives 赤い will be read by some people as 中高 despite actually being 平板, but **if connected to a noun the adjective should always have a [0] reading.** 
 
-_Text example:_「重い蓋が割れた」[0]
+_Example Sentence:_「重い蓋が割れた」[0]
 
 The 重い in 重い蓋が割れた should be kept at 平板 [0]. The speaker may choose to drop slightly after the adjective, but not during the adjective itself. If the noun has any accent, the adjective portion should still be kept flat. This is why dictionary entries for more common compound words like 貰い物 are 平板. 
 
