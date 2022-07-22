@@ -12,7 +12,7 @@ In the end this is my personal judgment and you may find that some things detail
   
 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、とか (2 kana 係助) the two kana will become 頭高[1] accent.
 
-Example:「それより」
+Example:「それより」[3]
 
 https://streamable.com/kg5xgh
 
