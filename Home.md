@@ -14,7 +14,7 @@ In the end this is my personal judgment and you may find that some things detail
 
 Example:「それより」[3]
 
-https://streamable.com/kg5xgh
+https://streamable.com/5ov9ez
 
 (Streamable links will auto loop if viewed directly)
 
@@ -22,7 +22,7 @@ Please note the exception of から、 ほど which are 平板 [0],  and だけ 
 
 Example:「だけど」[2]
 
-https://streamable.com/gcfniu
+https://streamable.com/gub1de
 
 Section 2 Adjectives + Nouns: (Both Adjectival suffixes and noun + adjectives "grouping" are discussed)
 
@@ -38,7 +38,7 @@ The 重い in 重い蓋が割れた should be kept at 平板 [0]. The speaker ma
 
 Video example:「貰い物 」 [0] (notice the the drop in だけど [2] again)
 
-https://streamable.com/5vyyy3
+https://streamable.com/ofwo35
 
 As an aside, when a character shouts 「おもい！」 can often have an accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail below. 
 
@@ -48,25 +48,25 @@ On groups of words: i.e. 君の名は can often be read as a group. Remember for
 
 Example of grouping:「一緒に表示される」[0]
 
-https://streamable.com/79ha20
+https://streamable.com/oixole
 
 When a 平板 word is followed by a 中高  i.e. 胃が痛い the pitch will drop on the last 拍 making this group a pattern [4] accent and there often no drop in pitch between the words.
 
 Example:「気が晴れる」[4]
 
-https://streamable.com/4y8ft0
+https://streamable.com/r5boeq
 
 This is very ordinary and might even be expected by learners, but is worth mention because the rule also applies to 尾高 word endings as well. This means pitch will still drop on the last 拍 making the 時 in その時 appear to be 頭高 but this is not because 時 has two pitch accents, the phrase is simply being read as a singular idea/noun and the drop is taking place on the last 拍. Phrases like this one can still be broken up, and there can be a slight drop between the two words, but just expect to hear it the aforementioned way more often than not. 
 
 Example: 「発現した時」[7]
 
-https://streamable.com/rqifvs
+https://streamable.com/xzzvcx
 
 When any of the various particle enders/connectors are present, the sentence ending dip does not occur on that beat (because it's no longer the last one) and sentence ending 平板 words are read according to their dictionary form. The logical extension of this principle is that it applies for 尾高 words. Where there is no sentence ending particle the slight pitch drop will take place on the last 拍. 
 
 Example: 「こんな時に」[5] leaves 時 with its regular [2] pattern
 
-https://streamable.com/jyhri2
+https://streamable.com/cezs04
 
 Section 4: Closing reminders for "Grouping": 
 
@@ -75,14 +75,14 @@ Remember this pattern only occurs when the accented word is last in a group. So,
 
 Example:「弱い自分を」 [2]
 
-https://streamable.com/pajak5
+https://streamable.com/ebs8nx
 
 
 Helper verbs which drop that follow groups will still drop as always.
 
 Example:「気が回らなくて」[6]
 
-https://streamable.com/darj2i
+https://streamable.com/pnc5g9
 
 
 尾高 + の is more well known, but I will include it here just in case, it isn't ironclad but for most 尾高 words which are followed by the particle の there is no drop. 
