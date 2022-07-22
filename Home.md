@@ -20,7 +20,7 @@ https://streamable.com/5ov9ez
 
 Please note the exception of から and ほど which are 平板 [0], and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
-ほど（程）is actually a noun. So is ごと（如）but they are included here due to following the same pattern. 
+ほど（程）is actually a noun. So is ごと（如）but they are included here due to following the same pattern and are usually written in kana. 
 
 _Word Examples:_ 
 
