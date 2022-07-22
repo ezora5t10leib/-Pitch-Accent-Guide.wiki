@@ -18,7 +18,7 @@ https://streamable.com/kg5xgh
 
 (Streamable links will auto loop if viewed directly)
 
-But, please note the exception of から、 ほど which are 平板 [0],  and だけ which maintains 尾高 dropping on the next 拍 after the word.
+Please note the exception of から、 ほど which are 平板 [0],  and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
 Example:「だけど」[2]
 
