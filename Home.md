@@ -45,7 +45,7 @@ https://streamable.com/gub1de
 
 ### Adjective + Noun Pairing
 
-平板 [0] adjectives 赤い will be read by some people as 中高 despite actually being 平板, but **if connected to a noun the adjective should always have a [0] reading.** 
+平板 [0] adjectives 赤い will be read by some people as 中高 despite actually being 平板, but **if connected to a noun the adjective should always have a [0] reading.** Reading it with an accent is still technically considered wrong, but might change one day.
 
 _Example Sentence:_「重い蓋が割れた」[0]
 
@@ -55,7 +55,7 @@ _Video example:_「貰い物 」 [0] (notice the the drop in だけど [2] again
 
 https://streamable.com/ofwo35
 
-As an aside, when a character shouts 「おもい！」 can often have an accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail in Section 3A. 
+As an aside, when a character shouts 「おもい！」 can often have a soft accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail in Section 3A. 
 
 ### Special Circumstances: 3拍平板 Adjective Pitch Dropping 
 
@@ -67,7 +67,7 @@ Note that the last 4 are an extension of the の rule because consonantal ん in
 
 _Text Example:_
 
-この墨は暗いです forces 暗い to become [2] even though it is a 平板 [0] adjective. 
+この墨は暗いです causes 暗い to become [2] even though it is a 平板 [0] adjective. This is confusing even for natives.
 
 # Section 3: Generic "Grouping"
 
