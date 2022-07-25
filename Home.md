@@ -1,13 +1,13 @@
 
 # Preface
-This information is taken primarily from [SeizeJapanese](https://www.youtube.com/c/SeizeJapanese). Check out the channel if you have the time, or if you are a newer learner. I have transcribed and condensed this information to be more quickly consumable for intermediate and above learners. If additional lesser known content covering this topic is found, more pages will probably be added to this wiki.
+This information is taken primarily from [SeizeJapanese](https://www.youtube.com/c/SeizeJapanese). Check out the channel if you have the time, or if you are a newer learner. I have transcribed and condensed this information to be more quickly consumable for intermediate and above learners. A huge focus of this guide is on pitch accents that change under certain conditions for Standard Tokyo dialect. If additional unfamiliar (to me) content covering this topic is found, more pages will probably be added to this wiki.
 
 These changes include but are not limited to:
 * Removal of exclusively beginner oriented content
 * Removal of more commonly available pitch knowledge
 * Removal of less flexible single use rules and examples
 
-In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner often responds to viewer questions, but please be polite when making requests. 
+In the end this is my personal judgment and this is by no means a comprehensive guide. If you are lost, please check out channel linked above, or look into another beginner friendly [Japanese pitch accent resource](https://www.kanshudo.com/howto/pitch). The Youtube channel owner often responds to viewer questions, but please be polite when making requests. 
 
 Lastly, no grammar or rules are a substitution for listening to native content. However, learning some of these rules confirmed my own suspicions and gave me tremendous confidence when speaking and reading. 
 
