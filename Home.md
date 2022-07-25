@@ -13,7 +13,7 @@ Lastly, no grammar or rules are a substitution for listening to native content. 
 
 # Section 1: 平板 Noun + 2 拍 Particle Behavior 
 
-(includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
+(The following list includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
   
 **Rule: 平板 [0] noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
 
@@ -25,7 +25,7 @@ https://streamable.com/5ov9ez
 
 Please note the exception of から and ほど which are 平板 [0], and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
-ほど（程）is actually a noun. So is ごと（如）but they are included here due to following the same pattern and are usually written in kana. 
+ほど（程）and ごと（如）are nouns but they are included due to usually being written in kana and having consistent patterns. 
 
 _Word Examples:_ 
 
