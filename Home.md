@@ -11,7 +11,7 @@ In the end this is my personal judgment and you may find that some things detail
 
 Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
 
-# Section 1 adverbial particles (副), case making particles (格助), connective particles (係助) when attached to nouns:
+# Section 1: 2 Kana Particles, including Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助) behavior when attached to nouns
   
 **Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
 
@@ -33,7 +33,7 @@ _Video Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
-# Section 2 Adjectives + Nouns: 
+# Section 2: Adjectives + Nouns
 
 ### Adjectival Suffixes:
 **らしい appended to nouns has the effect of creating multiple valid pitches for the same words.** They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. This can be viewed in a similar manner to how verb stems interact with pitch.) Pick one and try to be consistent.
@@ -54,7 +54,7 @@ https://streamable.com/ofwo35
 
 As an aside, when a character shouts 「おもい！」 can often have an accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail below. 
 
-# Section 3A Generic "Grouping":
+# Section 3A: Generic "Grouping"
 
 **Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often.** 
 
@@ -82,7 +82,7 @@ _Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern.
 
 https://streamable.com/cezs04
 
-# Section 3B: Closing Disclaimers
+# Section 3B: "Grouping" Disclaimers
 
 
 Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
@@ -111,7 +111,7 @@ Here is a native explaining one aspect of this.
 
 https://youtu.be/Dhe6LkUmZmA
 
-# Section 4, 3 拍 Adjective Pitch Dropping 
+# Section 4: 3 拍 Adjective Pitch Dropping 
 
 Every 3 mora/拍 adjective will become pattern 中高[2] when paired with the following, even if it is 平板 [0].
 
