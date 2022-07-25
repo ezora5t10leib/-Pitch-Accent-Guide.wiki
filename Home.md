@@ -111,9 +111,9 @@ Here is a native explaining one aspect of this.
 
 https://youtu.be/Dhe6LkUmZmA
 
-# Section 4: 3 拍 Adjective Pitch Dropping 
+# Section 4: 3 拍 平板 Adjective Pitch Dropping 
 
-Every 3 mora/拍 adjective will become pattern 中高[2] when paired with the following, even if it is 平板 [0].
+Every 3 mora/拍 adjective will become pattern 中高 [2] when paired with the following, even if it is 平板 [0].
 
 か、わ、なら、から、より、けれど、かしら、です、の、ので、んです、んだって、んじゃない
 
