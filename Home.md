@@ -60,7 +60,7 @@ As an aside, when a character shouts 「おもい！」 can often have an accent
 
 Phrases like 君の名は (the title of the popular anime) can often be read as a group. Both are 平板 and are often (but not always) read together in one string, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent/any-non [0] word) but is still present. If it is _not_ present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
 
-_Example of grouping:_「一緒に表示される」[0]
+_Example of "Grouping":_「一緒に表示される」[0]
 
 https://streamable.com/oixole
 
@@ -115,9 +115,10 @@ https://youtu.be/Dhe6LkUmZmA
 
 Every 3 mora/拍 adjective will become pattern 中高[2] when paired with the following, even if it is 平板 [0].
 
-か、わ、の、ので、なら、から、より、けれど、かしら、です、んです、んだって、んじゃない
+か、わ、なら、から、より、けれど、かしら、です、の、ので、んです、んだって、んじゃない
 
-Note that the last 3 are an extension of the の rule because consonantal ん in this case is an abbreviation of の. 
+Note that the last 4 are an extension of the の rule because consonantal ん in this case is an abbreviation of の. 
+
 
 ***
 
