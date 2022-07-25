@@ -13,7 +13,7 @@ Lastly, no grammar or rules are a substitution for listening to native content. 
 
 # Section 1 keijo (係助):
   
-**Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.**
+**Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For some people しか can be 
 
 _Example:_「それより」[3]
 
