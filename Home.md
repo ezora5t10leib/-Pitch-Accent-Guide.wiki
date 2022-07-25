@@ -99,14 +99,13 @@ https://streamable.com/cezs04
 
 ### "Grouping" Disclaimers
 
-Remember grouping in the same tone only occurs when the accented word is last in a group. So, the following naturally has a drop in tone after the accented adjective and does not rise again for the rest of the group. 
+Grouping in the same sustained tone only occurs when the accented word is last in a group. So, the following example has a drop in tone after the accented adjective and does not rise again for the rest of the group until the next accented word. 
 
 _Example:_「弱い自分を」 [2]
 
 https://streamable.com/ebs8nx
 
-
-Helper verbs which drop that follow groups will still drop as always.
+Behavior is consistent when an accented verb is last. A reminder that some helper verb forms still do drop for 平板 [0] and will still continue to drop when appended to a group. 気が回らない is [0] but the negative connective て form will still drop. 
 
 _Example:_「気が回らなくて」[6]
 
