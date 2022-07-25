@@ -11,7 +11,7 @@ In the end this is my personal judgment and you may find that some things detail
 
 Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
 
-# Section 1: 平板 [0] Noun + 2 拍 Particle Behavior 
+# Section 1: 平板 Noun + 2 拍 Particle Behavior 
 
 (includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
   
