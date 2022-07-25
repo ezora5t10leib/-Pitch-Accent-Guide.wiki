@@ -69,7 +69,7 @@ _Text Example:_
 
 この墨は暗いです forces 暗い to become [2] even though it is a 平板 [0] adjective. 
 
-# Section 3A: Generic "Grouping"
+# Section 3: Generic "Grouping"
 
 **Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often.** 
 
@@ -97,8 +97,7 @@ _Example:_ 「こんな時に」[5] leaves 時 with its regular [2] pattern.
 
 https://streamable.com/cezs04
 
-# Section 3B: "Grouping" Disclaimers
-
+### "Grouping" Disclaimers
 
 Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
 
