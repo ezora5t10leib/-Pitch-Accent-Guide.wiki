@@ -33,7 +33,7 @@ _Video Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
-# Section 2: Nouns + Adjectives
+# Section 2: Adjectives + Nouns
 
 ### Adjectival Suffixes:
 **らしい appended to nouns has the effect of creating multiple valid pitches for the same words.** They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. This can be viewed in a similar manner to how verb stems interact with pitch.) Pick one and try to be consistent.
