@@ -11,7 +11,7 @@ In the end this is my personal judgment and you may find that some things detail
 
 Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
 
-# Section 1: 2 Kana Particles, including Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助) behavior when attached to nouns
+# Section 1: 2 拍 Particles, including Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助) behavior when attached to nouns
   
 **Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
 
