@@ -11,9 +11,9 @@ In the end this is my personal judgment and you may find that some things detail
 
 Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
 
-# Section 1 keijo (係助):
+# Section 1 adverbial particles (副), case making particles (格助), connective particles (係助) when attached to nouns:
   
-**Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For some people しか can be 
+**Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
 
 _Example:_「それより」[3]
 
@@ -111,7 +111,13 @@ Here is a native explaining one aspect of this.
 
 https://youtu.be/Dhe6LkUmZmA
 
+# Section 4, 3 拍 Adjective Pitch Dropping 
 
+Every 3 mora/拍 adjective will become pattern 中高[2] when paired with the following, even if it is 平板 [0].
+
+か、わ、の、ので、なら、から、より、けれど、かしら、です、んです、んだって、んじゃない
+
+Note that the last 3 are an extension of the の rule because consonantal ん in this case is an abbreviation of の. 
 
 ***
 
