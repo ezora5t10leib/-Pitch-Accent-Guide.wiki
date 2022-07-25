@@ -21,7 +21,7 @@ _Example:_「それより」[3]
 
 https://streamable.com/5ov9ez
 
-(Streamable links will auto loop if viewed directly, and is my primary reason for choosing it over direct upload to github.)
+(Streamable links will auto loop if viewed directly, and is why I'm using it over github direct upload)
 
 Please note the exception of から and ほど which are 平板 [0], and だけ which maintains 尾高 dropping on the next 拍 after the word.
 
