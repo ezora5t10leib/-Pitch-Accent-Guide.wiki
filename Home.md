@@ -11,9 +11,9 @@ In the end this is my personal judgment and you may find that some things detail
 
 Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
 
-# Section 1: 2 拍 Particles, including Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助) behavior when attached to nouns
+# Section 1: 平板 [0] Noun + 2 拍 Particle Behavior (includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
   
-**Rule: 平板 noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
+**Rule: 平板 [0] noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
 
 _Example:_「それより」[3]
 
@@ -33,7 +33,7 @@ _Video Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
-# Section 2: Adjectives + Nouns
+# Section 2: Nouns + Adjectives
 
 ### Adjectival Suffixes:
 **らしい appended to nouns has the effect of creating multiple valid pitches for the same words.** They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. This can be viewed in a similar manner to how verb stems interact with pitch.) Pick one and try to be consistent.
@@ -58,7 +58,7 @@ As an aside, when a character shouts 「おもい！」 can often have an accent
 
 **Remember for everything that follows that this is not a rule that it must always be read this way, but it happens very often.** 
 
-Phrases like 君の名は (the title of the popular anime) can often be read as a group. Both are 平板 and are often (but not always) read together in one string, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent/any-non [0] word) but is still present. If it is _not_ present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
+Phrases like 君の名は (the title of the popular anime) can often be read as a group. Both are 平板 and are often (but not always) read together in one go, with the pitch dropping on the last 拍 of the sentence. This drop is not as big as other 起伏 words (any word with an accent/any-non [0] word) but is still present. If it is _not_ present, to native speakers it can sound like a question. This confusion happens because the last 拍 at the sentenceis supposed to drop slightly and many speakers have a very gentle sentence end inflection when asking a question. If the phrase is being read slow, dropping of pitch between きみの and なは may be acceptable, but to most native speakers it will sound like 君の縄. 
 
 _Example of "Grouping":_「一緒に表示される」[0]
 
