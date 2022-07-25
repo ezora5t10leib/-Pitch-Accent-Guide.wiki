@@ -54,7 +54,7 @@ https://streamable.com/ofwo35
 
 As an aside, when a character shouts 「おもい！」 can often have an accent [2], but this is due to the last beat being a sentence ending 拍. This will be explained in more detail in Section 3A. 
 
-### 3 拍 平板 Adjective Pitch Dropping 
+### Special Circumstances: 3 拍 平板 Adjective Pitch Dropping 
 
 Every 3 mora/拍 adjective will become pattern 中高 [2] when paired with the following, even if it is 平板 [0].
 
