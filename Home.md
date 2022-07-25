@@ -15,7 +15,7 @@ Lastly, no grammar or rules are a substitution for listening to native content. 
 
 (The following list includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
   
-**Rule: 平板 [0] noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
+**Rule: 平板 [0] noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板 [0].
 
 _Example:_「それより」[3]
 
