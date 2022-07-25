@@ -11,7 +11,9 @@ In the end this is my personal judgment and you may find that some things detail
 
 Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
 
-# Section 1: 平板 [0] Noun + 2 拍 Particle Behavior (includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
+# Section 1: 平板 [0] Noun + 2 拍 Particle Behavior 
+
+(includes Adverbial Particles (副), Case Making Particles (格助), Connective Particles (係助))
   
 **Rule: 平板 [0] noun + より、さえ、すら、まで、しか、やら、のみ、ごと、など、こそ、or とか (2 kana 係助) the two kana will become 頭高 [1] accent.** For very old people しか can be read 平板　[0].
 
@@ -33,7 +35,7 @@ _Video Example:_「だけど」[2]
 
 https://streamable.com/gub1de
 
-# Section 2: Adjectives + Nouns
+# Section 2: Adjectives
 
 ### Adjectival Suffixes:
 **らしい appended to nouns has the effect of creating multiple valid pitches for the same words.** They have the option of making 頭高 [1] nouns flat, so 兄らしい can either maintain a 頭高 [1] pattern with an optional very slight drop in pitch for the last 拍, or it could be transformed into a 中高 [4] pattern word. (The attached らしい is pattern [2] and attached to the noun. This can be viewed in a similar manner to how verb stems interact with pitch.) Pick one and try to be consistent.
