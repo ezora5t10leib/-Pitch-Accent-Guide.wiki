@@ -1,15 +1,15 @@
 
 # Preface
-This information is taken primarily from [SeizeJapanese](https://www.youtube.com/c/SeizeJapanese). Check out the channel if you have the time, or if you are a newer learner. I have transcribed and condensed this information to be more quickly consumable for intermediate and above learners. If I find more content like this, more pages will be added to this wiki.
+This information is taken primarily from [SeizeJapanese](https://www.youtube.com/c/SeizeJapanese). Check out the channel if you have the time, or if you are a newer learner. I have transcribed and condensed this information to be more quickly consumable for intermediate and above learners. If additional content like this is uncovered, more pages will be added to this wiki.
 
 These changes include but are not limited to:
 * Removal of exclusively beginner oriented content
 * Removal of more commonly available pitch knowledge
 * Removal of single use rules and examples
 
-In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner very often graciously responds to viewer questions, but please be polite when making requests or asking questions. 
+In the end this is my personal judgment and you may find that some things detailed here are not described sufficiently. If this is the case, please check out channel linked to the top of the page, or other Japanese pitch accent resources. The Youtube channel owner often responds to viewer questions, but please be polite when making requests. 
 
-Lastly, no grammar or rules are a substitution for listening to native content. But learning some of these rules myself confirmed many of my own suspicions and gave me more confidence when practicing. 
+Lastly, no grammar or rules are a substitution for listening to native content. However, learning some of these rules confirmed my own suspicions and gave me tremendous confidence when speaking and reading. 
 
 # Section 1: 平板 Noun + 2 拍 Particle Behavior 
 
