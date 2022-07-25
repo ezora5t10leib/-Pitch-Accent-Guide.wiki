@@ -99,7 +99,7 @@ https://streamable.com/cezs04
 
 ### "Grouping" Disclaimers
 
-Remember this pattern only occurs when the accented word is last in a group. So, the following naturally has a drop after the adjective. 
+Remember grouping in the same tone only occurs when the accented word is last in a group. So, the following naturally has a drop in tone after the accented adjective and does not rise again for the rest of the group. 
 
 _Example:_「弱い自分を」 [2]
 
