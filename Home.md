@@ -130,4 +130,4 @@ https://youtu.be/Dhe6LkUmZmA
 
 追伸～ 全部の例はダンまち第5話から来たんだ！
 
-All things said despite limited resources on these topics, it's all fairly common. 
+珍しいことだが、よくあることでもある。
