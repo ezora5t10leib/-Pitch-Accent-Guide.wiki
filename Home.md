@@ -1,6 +1,6 @@
 
 # Preface
-This information is taken primarily from [SeizeJapanese](https://www.youtube.com/c/SeizeJapanese); check out this channel if you have the time, especially if you are a newer learner. I have transcribed and condensed this information to be more quickly consumable for intermediate and above learners. If I find more content like this, more pages will be added to this wiki.
+This information is taken primarily from [SeizeJapanese](https://www.youtube.com/c/SeizeJapanese). Check out the channel if you have the time, or if you are a newer learner. I have transcribed and condensed this information to be more quickly consumable for intermediate and above learners. If I find more content like this, more pages will be added to this wiki.
 
 These changes include but are not limited to:
 * Removal of exclusively beginner oriented content
