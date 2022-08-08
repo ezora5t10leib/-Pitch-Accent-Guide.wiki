@@ -9,7 +9,7 @@ Native who discusses pitch accent topics: https://www.youtube.com/c/SeizeJapanes
 
 This one is relevant because of simply being slightly aware of it will help a reader readily remember words.
 
-i.e.
+_Example:_
 
 無きが代→ないがしろ→蔑ろ
 
