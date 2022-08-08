@@ -7,7 +7,7 @@ Native who discusses pitch accent topics: https://www.youtube.com/c/SeizeJapanes
 
 日本語の音便歴史: https://www.nihongo-appliedlinguistics.net/wp/archives/9146
 
-This one is relevant not for the memorization of conjugation patterns (which is inevitable with immersion, and requires no attention) because of simply being slightly aware of it will help a reader readily remember some words.
+This relevant not for the memorization of conjugation patterns (this is inevitable with immersion, and requires no such attention) but a slight awareness of it can help a reader readily remember some words and make sense of their origins.
 
 _Example:_
 
