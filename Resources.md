@@ -7,7 +7,7 @@ Native who discusses pitch accent topics: https://www.youtube.com/c/SeizeJapanes
 
 日本語の音便歴史: https://www.nihongo-appliedlinguistics.net/wp/archives/9146
 
-(This one is relevant because of simply being slightly aware of it will help a reader readily remember readings for words like 蔑ろ. 無きが代→ないがしろ→蔑ろ)
+(This one is relevant because of simply being slightly aware of it will help a reader readily remember words like 蔑ろ. 無きが代→ないがしろ→蔑ろ)
 
 
 ### Advanced
